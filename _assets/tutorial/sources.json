@@ -7,13 +7,6 @@
       "source_url": "https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png",
       "official_page_url": "https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md",
       "limits": "Shared Ace Applications UI reference; credentials and balance redacted; original capture date not supplied."
-    },
-    {
-      "file": "create-api-key-en.png",
-      "type": "redacted Ace screenshot",
-      "source_url": "https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png",
-      "official_page_url": "https://github.com/AceDataCloud/SunoDify/blob/8d3d03570e73324220f111f7fe343da0792a8071/README.md",
-      "limits": "Original example name says Dify tutorial; use an AstrBot-specific name. Not an AstrBot screenshot; original capture date not supplied."
     }
   ],
   "rights": "The two redacted Ace Applications screenshots are reproduced from the Ace Data Cloud SunoDify guide at the source URLs recorded here."
