@@ -30,9 +30,7 @@ For Agent-tool use, select a chat model that supports tool calling. Allow both S
 
 ![Copy an Ace key or open Manage Keys (redacted)](../_assets/tutorial/get-api-key-en.png)
 
-2. Use a name such as `AstrBot Seedance`. Set expiry/limits as needed and allow both `/seedance/videos` and `/seedance/tasks`. The screenshot’s Dify tutorial name is an older example.
-
-![Create an optional dedicated key (shared Ace page, not AstrBot)](../_assets/tutorial/create-api-key-en.png)
+2. Use a name such as `AstrBot Seedance`. Set expiry/limits as needed and allow both `/seedance/videos` and `/seedance/tasks`.
 
 Images reused and checked on 2026-10-18; original capture dates were not supplied. Credentials and balance are redacted. [Sources and version limits](../_assets/tutorial/sources.json).
 
